@@ -1,6 +1,6 @@
 {
   "name": "Lightweight 16-Bit Retro Theme",
-  "component": true,
+  "component": false,
   "license_url": null,    
   "about_url": null,
   "authors": "Aurevow.com",
