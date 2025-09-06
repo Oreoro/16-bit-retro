@@ -9,5 +9,11 @@
   "maximum_discourse_version": null,
   "assets": {},
   "color_schemes": {},
-  "modifiers": {} 
+  "modifiers": {},
+  "templates": {},
+  "theme_fields": {},
+  "settings": {
+    "show_welcome_banner": true,
+    "search_menu_style": "header_search"
+  }
 }
